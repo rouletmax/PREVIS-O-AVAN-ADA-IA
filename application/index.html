@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoletaPro Vision - Sistema Avançado</title>
+    <meta name="description" content="Sistema de IA para análise e previsão em roleta">
+    <meta name="theme-color" content="#e74c3c">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- LOADING -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <div class="loader-wheel"></div>
+                <span>RoletaPro</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVEGAÇÃO -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <div class="logo-wheel">🎯</div>
+                    <span>RoletaPro Vision</span>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-btn primary" onclick="startApp()">🚀 Usar App</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Sistema de <span class="gradient-text">Previsão Avançada</span></h1>
+                <p class="hero-description">IA, Machine Learning e análise estatística em uma plataforma única.</p>
+                <div class="hero-actions">
+                    <button class="hero-btn primary" onclick="startApp()">🎮 Usar Agora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEMO SECTION -->
+    <section id="demo" class="demo-section">
+        <div class="demo-container">
+            <div class="demo-app" id="demoApp">
+                <div class="demo-placeholder">
+                    <button class="demo-load-btn" onclick="loadDemoApp()">🚀 Carregar Demo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/landing.js"></script>
+    <script src="js/demo-engine.js"></script>
+    
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js');
+        }
+    </script>
+</body>
+</html>
